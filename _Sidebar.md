@@ -1,1 +1,0 @@
-* **[Plugin on WordPress](https://wordpress.org/plugins/simple-smtp/#description)**
