@@ -1,12 +1,14 @@
 There are multiple different ways to get started working on the code. The primary tool used is both/either **[Visual Studio Code](https://code.visualstudio.com/)** and **[Docker](https://www.docker.com/)** (and [Docker Compose](https://docs.docker.com/compose/), which needs installing separately on Linux) for local machine development, or **[GitPod](https://gitpod.io)** for cloud development.
 
-## Cloud Development
+## Methods
+
+### Cloud Development
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/soup-bowl/wp-simple-smtp)
 
 The project GitPod script is designed to set you up with a LAMP stack, complete with fully installed WordPress ready to go for edits. All contained within the GitPod platform.
 
-## Local Development
+### Local Development
 
 The repository is kitted out with a Docker Compose script that will set you up with a local server architecture designed perfectly for running WordPress. Also comes with essential tools for developing with Simple SMTP, such as an email catcher.
 
