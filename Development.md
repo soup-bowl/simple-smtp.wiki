@@ -56,3 +56,13 @@ This can be run by doing the following:
 ```bash
 php vendor/bin/phpunit
 ```
+
+## Styling (CSS) Changes
+
+This project uses **[Sass](https://sass-lang.com)** to keep the styling code clean and maintainable. You will need to [install a Sass compiler](https://sass-lang.com/install) for this.
+
+```bash
+sass sass/simple-smtp.scss assets/simple-smtp.css --style=compressed --watch
+```
+
+This only needs to be run if you're making changes. The output is committed, therefore it is not required to be run unless you're making styling changes.
