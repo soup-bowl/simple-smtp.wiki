@@ -8,6 +8,8 @@ There are multiple different ways to get started working on the code. The primar
 
 The project GitPod script is designed to set you up with a LAMP stack, complete with fully installed WordPress ready to go for edits. All contained within the GitPod platform.
 
+**GitHub Codespaces** support has also been added, in which participating members can access via the project 'code' button at the top right.
+
 ### Local Development
 
 The repository is kitted out with a Docker Compose script that will set you up with a local server architecture designed perfectly for running WordPress. Also comes with essential tools for developing with Simple SMTP, such as an email catcher.
