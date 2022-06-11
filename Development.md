@@ -2,15 +2,23 @@ There are multiple different ways to get started working on the code. The primar
 
 ## Methods
 
-### Cloud Development
+### Easy Cloud Development
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/soup-bowl/wp-simple-smtp)
 
 The project GitPod script is designed to set you up with a LAMP stack, complete with fully installed WordPress ready to go for edits. All contained within the GitPod platform.
 
-**GitHub Codespaces** support has also been added, in which participating members can access via the project 'code' button at the top right.
+### Devcontainer & GitHub CodeSpaces
 
-### Local Development
+I'm in the process of adding a devcontainer setup to the project. **In the develop branch, you currently need to change the URL in :8082 DB client to localhost** - a solution is being worked on.
+
+If you use either [GitHub Codespaces](https://github.com/features/codespaces) or [VS Code Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers), you should receive the same setup. Codespaces are still currently in closed beta, and requires being approved on a waitlist. Containers extension for local VS Code is open to all.
+
+### Local Development with Docker
+
+Pretty much the same as above - just open a terminal in the root of the project and run `docker-compose up --build -d`. Bear in mind you'll also need to run Composer.
+
+## Explanation
 
 The repository is kitted out with a Docker Compose script that will set you up with a local server architecture designed perfectly for running WordPress. Also comes with essential tools for developing with Simple SMTP, such as an email catcher.
 
@@ -28,6 +36,8 @@ Tool       | URL
 WordPress  | http://localhost:8080/
 MailHog    | http://localhost:8081/
 phpMyAdmin | http://localhost:8082/
+
+(URLs may differ depending on dev method used).
 
 You can also speedline the WordPress installation process with the quickstart script, by running:
 
