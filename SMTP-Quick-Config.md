@@ -14,3 +14,12 @@ SendGrid | https://docs.sendgrid.com/for-developers/sending-email/getting-starte
 Pepipost |
 SendinBlue |
 Amazon SES | https://docs.aws.amazon.com/ses/latest/dg/send-using-smtp-programmatically.html
+
+## Contributing
+
+There's a couple of methods to contribute new configurations:
+
+* [Open an SMTP Config issue](https://github.com/soup-bowl/wp-simple-smtp/issues/new?assignees=&labels=smtp-setting&template=smtp_report.md&title=), with a URL to the SMTP settings of the platform.
+* Open a **pull request** tagged with 'smtp-setting' modifying the `class-quickconfig.php` file, and specify the citation in the pull request details/comments.
+
+Note that if the SMTP settings are behind a locked/login-wall page, they will not be added.
