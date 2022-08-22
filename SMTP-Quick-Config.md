@@ -4,6 +4,8 @@ The quick configuration settings can be [found in the class-quickconfig.php file
 
 In cases where the answer is not clear (which seems to be becoming more true as providers push for you to use their bespoke APIs), the **most authoritative answer** is chosen (e.g. a dedicated SMTP settings kb page, then an article discussing SMTP, etc).
 
+A maintained list of entries helps to ensure the current records are up-to-date. If a provider does **not publicly display SMTP settings**, then it is not suitable for listing, as there won't be an easily accessible source of verification when they change details.
+
 Name | Info Source
 -|-
 Gmail | https://support.google.com/mail/answer/7126229?hl=en#zippy=%2Cstep-change-smtp-other-settings-in-your-email-client
