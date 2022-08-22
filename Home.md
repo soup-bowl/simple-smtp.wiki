@@ -1,12 +1,16 @@
-![](https://soupbowl.io/assets/img/wp-ssmtp-150x150.webp)
+<p align="center">
+<img src="https://soupbowl.io/assets/img/wp-ssmtp-150x150.webp" alt="Simple SMTP logo, a red envelope enclosed in a red circle" />
+</p>
 
-[![CodeFactor](https://www.codefactor.io/repository/github/soup-bowl/wp-simple-smtp/badge)](https://www.codefactor.io/repository/github/soup-bowl/wp-simple-smtp)
-[![Per-commit CI Test](https://github.com/soup-bowl/wp-simple-smtp/actions/workflows/test.yml/badge.svg)](https://github.com/soup-bowl/wp-simple-smtp/actions/workflows/test.yml)
-[
-![WordPress Plugin Downloads](https://img.shields.io/wordpress/plugin/dm/simple-smtp?logo=wordpress&color=blue)
-![WordPress Plugin Active Installs](https://img.shields.io/wordpress/plugin/installs/simple-smtp?logo=wordpress&color=blue)
-![WordPress Plugin Rating](https://img.shields.io/wordpress/plugin/rating/simple-smtp?logo=wordpress&color=blue)
-](https://wordpress.org/plugins/simple-smtp/)
+<p align="center">
+<a href="https://www.codefactor.io/repository/github/soup-bowl/wp-simple-smtp"><img src="https://www.codefactor.io/repository/github/soup-bowl/wp-simple-smtp/badge" />
+<a href="https://github.com/soup-bowl/wp-simple-smtp/actions/workflows/test.yml"><img src="https://github.com/soup-bowl/wp-simple-smtp/actions/workflows/test.yml/badge.svg" alt="Per-commit CI Test" /></a>
+<a href="https://wordpress.org/plugins/simple-smtp/">
+<img src="https://img.shields.io/wordpress/plugin/dm/simple-smtp?logo=wordpress&color=blue" alt="WordPress Plugin Downloads" />
+<img src="https://img.shields.io/wordpress/plugin/installs/simple-smtp?logo=wordpress&color=blue" alt="WordPress Plugin Active Installs" />
+<img src="https://img.shields.io/wordpress/plugin/rating/simple-smtp?logo=wordpress&color=blue" alt="WordPress Plugin Rating" />
+</a>
+</p>
 
 This wiki contains information relating to the **WordPress Simple SMTP** plugin, which can be [found on the WordPress Plugin Directory](https://wordpress.org/plugins/simple-smtp/).
 
