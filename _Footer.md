@@ -1,1 +1,1 @@
-**[Developer website](https://soupbowl.io/projects/wp-simple-smtp)** | **[Plugin on WordPress](https://wordpress.org/plugins/simple-smtp/#description)**
+**[Developer website](https://soupbowl.dev)** | **[Plugin on WordPress](https://wordpress.org/plugins/simple-smtp/#description)**
