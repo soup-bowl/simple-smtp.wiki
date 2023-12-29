@@ -1,1 +1,1 @@
-**[bugfix-only](https://blog.soupbowl.io/2023/12/state-of-open-source)** | [Developer website](https://soupbowl.io) | [Plugin on WordPress](https://wordpress.org/plugins/simple-smtp/#description)
+:warning: **[bugfix-only](https://blog.soupbowl.io/2023/12/state-of-open-source)** | [Developer website](https://soupbowl.io) | [Plugin on WordPress](https://wordpress.org/plugins/simple-smtp/#description)
