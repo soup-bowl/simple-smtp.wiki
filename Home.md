@@ -16,9 +16,6 @@ This wiki contains information relating to the **WordPress Simple SMTP** plugin,
 
 Please see the [navigation box](#wiki-pages-box) for the pages inside the wiki.
 
-> [!WARNING]  
-> The plugin will be prioritising **bug fixes** for the foreseeable. However, the plugin is still **supported**. [Please read more here](https://blog.soupbowl.io/2023/12/state-of-open-source).
-
 ## Goals
 
 The goals of the **Simple SMTP** plugin are to simply achieve:
