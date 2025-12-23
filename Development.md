@@ -2,13 +2,7 @@ There are multiple different ways to get started working on the code. The primar
 
 ## Methods
 
-### Easy Cloud Development
-
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/soup-bowl/wp-simple-smtp)
-
-The project GitPod script is designed to set you up with a LAMP stack, complete with fully installed WordPress ready to go for edits. All contained within the GitPod platform.
-
-### Devcontainer & GitHub CodeSpaces
+### Devcontainer & GitHub Codespaces
 
 I'm in the process of adding a devcontainer setup to the project. **In the develop branch, you currently need to change the URL in :8082 DB client to localhost** - a solution is being worked on.
 
